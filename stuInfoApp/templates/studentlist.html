@@ -1,0 +1,73 @@
+{% extends 'master/base.html' %}
+
+
+{% block body %}
+
+<div class="container">
+    <h2>Student Information</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Department</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for student in stutable %}
+            <tr>
+                <td>{{ student.stu_name }}</td>
+                <td>{{ student.stu_age }}</td>
+                <td>{{ student.stu_dept }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<style>
+body{
+    background:#f1f5f9;
+    font-family:Arial;
+}
+
+.container{
+    width:85%;
+    margin:50px auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+th{
+    background:#38bdf8;
+    color:#0f172a;
+    padding:12px;
+    text-align:left;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#e2e8f0;
+}
+</style>
+{% endblock body %}
+    
