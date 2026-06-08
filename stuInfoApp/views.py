@@ -28,3 +28,9 @@ def stuform(request):
         return redirect('stuform')
 
     return render(request,"studentform.html")
+
+def delete_student(request, id):
+    student = stuModel.objects.get(id=id)
+    student.delete()
+
+    return redirect('stushow')

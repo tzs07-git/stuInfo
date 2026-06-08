@@ -4,4 +4,5 @@ from stuInfoApp.views import *
 urlpatterns = [
     path('stupage/',stushow , name = 'stushow'),
     path('stuform/',stuform, name='stuform'),
+    path('delete/<int:id>/',delete_student, name='delete_student'),
 ]

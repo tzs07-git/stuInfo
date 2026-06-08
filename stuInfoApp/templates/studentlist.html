@@ -12,6 +12,7 @@
                 <th>Name</th>
                 <th>Age</th>
                 <th>Department</th>
+                <th>Action</th>
             </tr>
         </thead>
 
@@ -21,6 +22,9 @@
                 <td>{{ student.stu_name }}</td>
                 <td>{{ student.stu_age }}</td>
                 <td>{{ student.stu_dept }}</td>
+                <td>
+                    <a href="{% url 'delete_student' student.id %}" class="btn btn-denger" >Delete</a>
+                </td>
             </tr>
             {% endfor %}
         </tbody>
