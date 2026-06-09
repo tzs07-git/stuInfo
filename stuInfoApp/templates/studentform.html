@@ -10,13 +10,13 @@
         {% csrf_token %}
 
         <label>Name</label>
-        <input type="text" name="stu_name" placeholder="Enter student name" required>
+        <input type="text" name="stu_name" value="{{ student.stu_name|default:'' }}" placeholder="Enter student name" required>
 
         <label>Age</label>
-        <input type="number" name="stu_age" placeholder="Enter age" required>
+        <input type="number" name="stu_age" value="{{ student.stu_age|default:'' }}" placeholder="Enter age" required>
 
         <label>Department</label>
-        <input type="text" name="stu_dept" placeholder="Enter department" required>
+        <input type="text" name="stu_dept"  value="{{ student.stu_dept|default:'' }}"placeholder="Enter department" required>
 
         <button type="submit">Save Student</button>
     </form>
